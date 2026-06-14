@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  background: #0E0D1A;
+  color: #E7E5F0;
+}
+
+/* Фиксированный фон со светящимися пятнами (aurora glow) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(42rem 42rem at 12% -8%, rgba(83, 74, 183, 0.32), transparent 60%),
+    radial-gradient(38rem 38rem at 96% 6%, rgba(60, 52, 137, 0.30), transparent 60%),
+    radial-gradient(52rem 52rem at 50% 116%, rgba(124, 110, 240, 0.18), transparent 60%);
+}
