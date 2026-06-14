@@ -9,7 +9,7 @@ const spaceGrotesk = Space_Grotesk({
 
 export const metadata = {
   title: 'PTMarket — маркетплейс модов для пенспиннинга',
-  description: 'Покупайте и продавайте авторские моды напрямую между спиннерами',
+  description: 'Свободная площадка для купли-продажи модов и номодов для пенспиннинга',
 }
 
 export default function RootLayout({ children }) {
